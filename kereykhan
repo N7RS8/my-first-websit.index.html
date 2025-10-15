@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Әке Хан - Өмірбаяны</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 5px;
+        }
+        h1, h2 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        h1 {
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .photo-placeholder {
+            width: 200px;
+            height: 250px;
+            background-color: #ecf0f1;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #bdc3c7;
+            border-radius: 5px;
+        }
+        .timeline {
+            margin-left: 20px;
+        }
+        .timeline-item {
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 20px;
+        }
+        .timeline-item:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #3498db;
+            font-size: 20px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ecf0f1;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Әке Хан Өмірбаяны</h1>
+        
+        <div class="section">
+            <div class="photo-placeholder">
+                [Әке Ханның суреті]
+            </div>
+            
+            <h2>Негізгі ақпарат</h2>
+            <p><strong>Толық аты:</strong> Әке Хан</p>
+            <p><strong>Туған жылы:</strong> 19XX</p>
+            <p><strong>Туған жері:</strong> Қазақстан</p>
+            <p><strong>Ұлты:</strong> Қазақ</p>
+        </div>
+        
+        <div class="section">
+            <h2>Өмірбаян</h2>
+            <p>Әке Хан - біздің отбасымыздың басты тірегі, балалары мен немерелері үшін үлгі, сенім және махаббат нышаны. Оның өмір жолы қиындықтарға толы болғанымен, ол әрқашан тік тұрып, отбасына қамқорлық жасады.</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <strong>Балалық шағы</strong> - Әке Хан Қазақстанның ауылдық аймағында дүниеге келді. Балалық шағында табиғаттың құшағында өсіп, еңбекке ерте баулыған.
+                </div>
+                <div class="timeline-item">
+                    <strong>Жастық шағы</strong> - Жастық жылдарында оқып, кәсіп иеленді. Өз кәсібінде шеберлікке жетіп, көптеген жас мамандарды тәрбиелеп шығарды.
+                </div>
+                <div class="timeline-item">
+                    <strong>Отбасы құруы</strong> - Әке Хан сүйікті жарға үйленіп, бақытты отбасы құрды. Балаларын тәрбиелеуге көп күш жұмсап, олардың білім алуына мүмкіндік жасады.
+                </div>
+                <div class="timeline-item">
+                    <strong>Қазіргі кезі</strong> - Қазір Әке Хан балалары мен немерелерімен бірге өмір сүріп, олардың жетістіктерімен мақтаныш сезіп, тәжірибесімен көмектесуде.
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Қадірлі қасиеттері</h2>
+            <ul>
+                <li>Өте адал және сенімді адам</li>
+                <li>Отбасына шексіз мейірімді</li>
+                <li>Еңбекқор және жауапкершілік иесі</li>
+                <li>Даналық пен тәжірибенің көзі</li>
+                <li>Жомарт жүрек иесі</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Біздің сүйіспеншілігіміз</h2>
+            <p>Әке Хан - біз үшін тек әке ғана емес, сонымен қатар дос, жол көрсетуші және өмірдегі ең мықты тірек. Оның сабақтары мен кеңестері біздің өмір жолымызда әрқашан нұр болып тұрады.</p>
+            <p>Біз оған деген сүйіспеншілігімізді әрқашан сезіндіреміз және оның денсаулығы мен бақыты үшін тілектеспіз.</p>
+        </div>
+        
+        <footer>
+            <p>Бұл сайт Әке Ханға деген сүйіспеншілікпен жасалды</p>
+            <p>Автор:Аликаидар Нұрсұлтан</p>
+        </footer>
+    </div>
+</body>
+</html>
